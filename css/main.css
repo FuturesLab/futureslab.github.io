@@ -1165,6 +1165,7 @@ h3 { color: var(--ink); }
 .home-work { border-top: 1px solid var(--line); }
 .section-heading { align-items: end; display: flex; justify-content: space-between; margin-bottom: 34px; }
 .section-heading h2 { margin: 0; }
+.section-heading .section-note { color: var(--ink-soft); margin: 10px 0 0; }
 .section-heading > a { align-items: center; background: var(--ink); border: 1px solid var(--ink); color: white; display: inline-flex; font-size: 1.05rem; gap: 24px; justify-content: space-between; padding: 9px 14px; text-decoration: none; transition: background-color .18s ease, border-color .18s ease, color .18s ease; }
 .section-heading > a:hover, .section-heading > a:focus { background: var(--acid); border-color: var(--acid); color: var(--ink); text-decoration: none; }
 
